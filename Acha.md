@@ -1,0 +1,17 @@
+## 팀소개 👨‍👨‍👧‍👦
+
+
+S020 배남석 | S021 변상연 | S052 조승기 | S059 홍성철
+-- | -- | -- | --
+  |   |   |  
+[NamSeok-Bae](https://github.com/NamSeok-Bae) | [sangyeon3](https://github.com/sangyeon3) | [seungki-cho](https://github.com/seungki-cho) | [godo129](https://github.com/godo129)
+
+<br/>
+
+## Team Rule 👊
+
+- [그라운드 룰](https://aluminum-beech-1e1.notion.site/b5fc23c98f9a437893aed85f036f5e14)
+- [git convention]()
+- [프로젝트 구조 및 계획]()
+
+

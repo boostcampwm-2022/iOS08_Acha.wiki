@@ -3,14 +3,16 @@
  - [git convention](https://github.com/boostcampwm-2022/iOS08_Acha/wiki/)
  - [프로젝트 구조 및 계획](https://github.com/boostcampwm-2022/iOS08_Acha/wiki/)
 
-### 스터디 
-
 ### 개발로그
+
+### 회고 
 
 ### 미팅기록 
 
 ### 기술 
 - RxSwift
+
+### 스터디 
 
 ### 발표 
  - 1주차 - 기획 발표 

@@ -3,6 +3,8 @@
  - [git convention](https://github.com/boostcampwm-2022/iOS08_Acha/wiki/)
  - [프로젝트 구조 및 계획](https://github.com/boostcampwm-2022/iOS08_Acha/wiki/)
 
+### 개발로그
+
 ### 미팅기록 
 
 ### 기술 

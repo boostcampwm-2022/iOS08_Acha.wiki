@@ -3,6 +3,8 @@
  - [git convention](https://github.com/boostcampwm-2022/iOS08_Acha/wiki/)
  - [프로젝트 구조 및 계획](https://github.com/boostcampwm-2022/iOS08_Acha/wiki/)
 
+### 기술 
+
 ### 발표 
  - 1주차 
  - 2주차 

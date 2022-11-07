@@ -4,3 +4,9 @@
  - [프로젝트 구조 및 계획](https://github.com/boostcampwm-2022/iOS08_Acha/wiki/)
 
 ### 발표 
+ - 1주차 
+ - 2주차 
+ - 3주차 
+ - 4주차 
+ - 5주차
+ - 6주차 

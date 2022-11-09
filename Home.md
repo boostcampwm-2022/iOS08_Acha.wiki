@@ -18,7 +18,7 @@ S020 배남석 | S021 변상연 | S052 조승기 | S059 홍성철
 ## 스프린트 회의록 및 데일리 스크럼
 |/|Mon|Tue|Wed|Thu|Fri|Sat|Sun|
 |:-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:|
-|1주차|[🎳](https://aluminum-beech-1e1.notion.site/11-07-fcf4bbb622d549f1a9d23e4d1b15cb6d)|[😄](https://aluminum-beech-1e1.notion.site/11-08-46aa6e11061b4807a4f0e6d43f012361)|[❌]()|[❌]()|[❌]()|[❌]()|[❌]()
+|1주차|[🎳](https://aluminum-beech-1e1.notion.site/11-07-fcf4bbb622d549f1a9d23e4d1b15cb6d)|[😄](https://aluminum-beech-1e1.notion.site/11-08-46aa6e11061b4807a4f0e6d43f012361)|[👊](https://aluminum-beech-1e1.notion.site/11-09-616d126a2b134811b99168268909968b)|[❌]()|[❌]()|[❌]()|[❌]()
 |2주차|[❌]()|[❌]()|[❌]()|[❌]()|[❌]()|[❌]()|[❌]()
 |3주차|[❌]()|[❌]()|[❌]()|[❌]()|[❌]()|[❌]()|[❌]()
 |4주차|[❌]()|[❌]()|[❌]()|[❌]()|[❌]()|[❌]()|[❌]()

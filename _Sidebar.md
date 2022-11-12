@@ -6,7 +6,7 @@
 ### 개발로그
 
 ### 회고 
-- [1주차]()
+- [1주차](https://aluminum-beech-1e1.notion.site/1-7275fad5e0fd475c8281e8124dac5d10)
 
 ### 미팅기록 
 

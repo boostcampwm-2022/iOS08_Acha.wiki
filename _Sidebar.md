@@ -16,7 +16,7 @@
 ### 스터디 
 
 ### 발표 
- - [1주차] (https://docs.google.com/presentation/d/1LtXXGUQxvexHqHs8zl1Fe87ULO65a9m_m9LMqtvpPiY/edit?usp=sharing)
+ - [1주차](https://docs.google.com/presentation/d/1LtXXGUQxvexHqHs8zl1Fe87ULO65a9m_m9LMqtvpPiY/edit?usp=sharing)
  - 2주차 - 데모 발표
  - 3주차 - 데모 발표
  - 4주차 - 데모 발표

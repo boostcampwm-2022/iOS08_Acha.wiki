@@ -3,7 +3,7 @@
 
 S020 배남석 | S021 변상연 | S052 조승기 | S059 홍성철
 -- | -- | -- | --
-  |   |   |  
+ <img src="https://avatars.githubusercontent.com/u/76683388?v=4" width="150"> | <img src="https://avatars.githubusercontent.com/u/68235938?v=4" width="150">  |  <img src="https://avatars.githubusercontent.com/u/57134892?v=4" width="150"> |  <img src="https://avatars.githubusercontent.com/u/76652929?v=4" width="150">
 [NamSeok-Bae](https://github.com/NamSeok-Bae) | [sangyeon3](https://github.com/sangyeon3) | [seungki-cho](https://github.com/seungki-cho) | [godo129](https://github.com/godo129)
 
 <br/>

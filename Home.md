@@ -14,6 +14,11 @@ S020 배남석 | S021 변상연 | S052 조승기 | S059 홍성철
 - [git convention](https://aluminum-beech-1e1.notion.site/Git-Convention-efe1ac96cc394401bbac7750641e23ce)
 - [프로젝트 구조 및 계획]()
 
+## 기획 및 디자인 🖌️
+- [기획서](https://docs.google.com/presentation/d/15QvGdcqGai7uk0FsVaIlAWqlKuqdy33IYzGWMjCXFDY/edit#slide=id.g18757028042_1_0)
+- [디자인](https://www.figma.com/file/giVZ7aHu1nq95XU95BbVvb/%EC%95%84%EC%B0%A8?node-id=221%3A1571)
+- [Flowchart]()
+
 
 ## 스프린트 회의록 및 데일리 스크럼
 |/|Mon|Tue|Wed|Thu|Fri|Sat|Sun|

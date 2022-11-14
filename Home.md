@@ -17,6 +17,7 @@ S020 배남석 | S021 변상연 | S052 조승기 | S059 홍성철
 ## 기획 및 디자인 🖌️
 - [기획서](https://docs.google.com/presentation/d/15QvGdcqGai7uk0FsVaIlAWqlKuqdy33IYzGWMjCXFDY/edit#slide=id.g18757028042_1_0)
 - [디자인](https://www.figma.com/file/giVZ7aHu1nq95XU95BbVvb/%EC%95%84%EC%B0%A8?node-id=221%3A1571)
+- [Backlog](https://aluminum-beech-1e1.notion.site/5e788fa71da84e3db97b39c996b23839?v=4cd935acf43f45e089146bf4575c7653)
 - [Flowchart]()
 
 

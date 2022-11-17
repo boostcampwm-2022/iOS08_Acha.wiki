@@ -16,7 +16,7 @@
 
 ### 발표 자료
  - [1주차](https://docs.google.com/presentation/d/1LtXXGUQxvexHqHs8zl1Fe87ULO65a9m_m9LMqtvpPiY/edit?usp=sharing)
- - 2주차 - 데모 발표
+ - [2주차 - 데모 발표](https://docs.google.com/presentation/d/1OTwDmi2jZZwVScDuS4aDH2azFUXAlFEvfSwVyilpi_M/edit#slide=id.g196442b00d8_2_364)
  - 3주차 - 데모 발표
  - 4주차 - 데모 발표
  - 5주차 - 데모 발표

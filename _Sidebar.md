@@ -7,6 +7,7 @@
 
 ### 회고 
 - [1주차](https://aluminum-beech-1e1.notion.site/1-7275fad5e0fd475c8281e8124dac5d10)
+- [2주차](https://aluminum-beech-1e1.notion.site/2-6798a15ce0f142088f6d5b1c513da305)
 
 ### 기술 공유
 - [기술공유](https://github.com/boostcampwm-2022/iOS08_Acha/wiki/기술-공유)

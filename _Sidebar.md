@@ -14,6 +14,7 @@
 
 ### 스프린트 계획 회의 
 - [2주차](https://aluminum-beech-1e1.notion.site/6f820d65e9ca49888d37c1aba24c13d6)
+- [3주차]()
 
 ### 발표 자료
  - [1주차](https://docs.google.com/presentation/d/1LtXXGUQxvexHqHs8zl1Fe87ULO65a9m_m9LMqtvpPiY/edit?usp=sharing)

@@ -10,6 +10,7 @@
 - [2주차](https://aluminum-beech-1e1.notion.site/2-6798a15ce0f142088f6d5b1c513da305)
 - [3주차](https://aluminum-beech-1e1.notion.site/3-43d9a3b9bf7544b4973f17c454871932)
 - [4주차](https://aluminum-beech-1e1.notion.site/4-9bcca02c75554d268f365adaf957eca0)
+- [5주차](https://aluminum-beech-1e1.notion.site/5-286c220cc4b448e39f13fb41dbc90880)
 
 ### 기술 공유
 - [기술공유](https://github.com/boostcampwm-2022/iOS08_Acha/wiki/기술-공유)
@@ -25,5 +26,5 @@
  - [2주차 데모](https://docs.google.com/presentation/d/1OTwDmi2jZZwVScDuS4aDH2azFUXAlFEvfSwVyilpi_M/edit#slide=id.g196442b00d8_2_364)
  - [3주차 데모](https://docs.google.com/presentation/d/1_BL-wAzUNu0v3DC1k0fnak1X6kTb19kz/edit?usp=sharing&ouid=110161043648079694550&rtpof=true&sd=true)
  - [4주차 데모](https://docs.google.com/presentation/d/1u801lypmZZU582ABgSBA-jz9fihhMU7hCrrIT0-f_8U/edit?usp=sharing)
- - 5주차 - 데모 발표
+ - [5주차 데모](https://docs.google.com/presentation/d/15z4skb1XwHjIX1IrY7Y6Op5GabKr6-Su/edit?usp=share_link&ouid=110161043648079694550&rtpof=true&sd=true)
  - 6주차 - 최종데모

@@ -18,6 +18,9 @@ S020 배남석 | S021 변상연 | S052 조승기 | S059 홍성철
 - [기획서](https://docs.google.com/presentation/d/15QvGdcqGai7uk0FsVaIlAWqlKuqdy33IYzGWMjCXFDY/edit#slide=id.g18757028042_1_0)
 - [디자인](https://www.figma.com/file/onkQz7XHvWy2CpW3mcHFhd/%EC%95%84%EC%B0%A8---%EB%95%85%EB%94%B0%EB%A8%B9%EA%B8%B0-%EA%B2%8C%EC%9E%84-%EB%94%94%EC%9E%90%EC%9D%B8?node-id=0%3A1&t=zw1v8rkz9BaWQmsK-1)
 
+## 기술 공유 
+
+[기술 공유](https://github.com/boostcampwm-2022/iOS08_Acha/wiki/%EA%B8%B0%EC%88%A0-%EA%B3%B5%EC%9C%A0)
 
 
 ## 스프린트 회의록 및 데일리 스크럼

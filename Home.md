@@ -20,7 +20,7 @@ S020 배남석 | S021 변상연 | S052 조승기 | S059 홍성철
 
 
 <details>
-<summary><h2>🛠️ 기술공유</h2></summary>
+<summary><h2>기술공유 🛠️</h2></summary>
 <h2>
 MapKit
 </h2>

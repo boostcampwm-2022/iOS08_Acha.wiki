@@ -12,7 +12,7 @@ S020 배남석 | S021 변상연 | S052 조승기 | S059 홍성철
 
 - [그라운드 룰](https://aluminum-beech-1e1.notion.site/b5fc23c98f9a437893aed85f036f5e14)
 - [git convention](https://aluminum-beech-1e1.notion.site/Git-Convention-bd914518fd434d2c937749c79aa3a9fc)
-- [프로젝트 구조 및 계획]()
+- [템플릿](https://github.com/boostcampwm-2022/iOS08_Acha/wiki/%ED%85%9C%ED%94%8C%EB%A6%BF)
 
 ## 기획 및 디자인 🖌️
 - [기획서](https://docs.google.com/presentation/d/15QvGdcqGai7uk0FsVaIlAWqlKuqdy33IYzGWMjCXFDY/edit#slide=id.g18757028042_1_0)

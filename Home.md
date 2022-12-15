@@ -20,19 +20,116 @@ S020 배남석 | S021 변상연 | S052 조승기 | S059 홍성철
 
 
 <details>
-<summary>기술공유</summary>
-<br>
-기술1
-</br>
-<br>
-기술1
-</br>
-<br>
-기술1
-</br>
-<br>
-기술1
-</br>
+<summary><h2>기술공유</h2></summary>
+<h2>
+MapKit
+</h2>
+<ul>
+<li>
+<a href="https://github.com/sangyeon3/mapKitPractice">지도 띄우고 내 위치 표시 + 이동 거리 표시</a>
+</li>
+<li>
+MapKit Annotation <a href="https://velog.io/@godo/Mapkit-%EB%A5%BC-%EB%B0%B0%EC%9B%8C%EB%B3%B4%EC%9E%90-1">1</a>,  <a href="https://velog.io/@godo/Mapkit-%EC%9D%84-%EB%B0%B0%EC%9B%8C%EB%B3%B4%EC%9E%90-2">2</a>
+</li>
+<li>
+<a href="https://velog.io/@csk/MapKit으로-원하는-위치-띄우기">MapKit으로 원하는 위치 띄우기</a>
+</li>
+</ul>
+<hr>
+<h2>
+CoreLocation
+</h2>
+<ul>
+<li>
+<a href="https://velog.io/@csk/CoreLocation-현재위치-가져오기">CorLocation 현재 위치 가져오기</a>
+</li>
+</ul>
+
+<hr>
+<h2>
+HealthKit
+</h2>
+<ul>
+<li>
+<a href="https://sngn.tistory.com/10">HealthKit Data Type, HealthKit 사용해보기</a>
+</li>
+</ul>
+
+<hr>
+<h2>
+Firebase 
+</h2>
+<ul>
+<li>
+<a href="https://velog.io/@csk/Firebase-Realtime-Database-UIKit">Realtime Database 설치, 및 간단한 사용법</a>
+</li>
+<li>
+<a href="https://sngn.tistory.com/11">firebase 사용하기 (Realtime Database)</a>
+</li>
+</ul>
+
+<hr>
+<h2>
+Custom SPM
+</h2>
+<ul>
+<li>
+<a href="https://aluminum-beech-1e1.notion.site/Package-Custom-162a61e7e4d34c43a9710fad5cebe36d">Custom으로 SPM 작성하기</a>
+</li>
+</ul>
+
+<hr>
+<h2>
+Tuist
+</h2>
+<ul>
+<li>
+<a href="https://velog.io/@godo/Tuist-%EB%A5%BC-%EC%8D%A8%EB%B3%B4%EC%9E%90">Tuist 를 써보자</a>
+</li>
+</ul>
+
+
+<hr>
+<h2>
+Architecture
+</h2>
+<ul>
+<li>
+<a href="https://velog.io/@godo/iOS-Swift-Clean-Architecture">CleanArchitecture</a>
+</li>
+</ul>
+
+
+<hr>
+<h2>
+RxSwift
+</h2>
+<ul>
+<li>
+<a href="https://spotted-shame-775.notion.site/RxSwift-Observable-Trait-Subject-Relay-c9c4800b2208430a9dab79407ad14202">RxSwift(Observable, Trait, Subject, Relay)</a>
+</li>
+</ul>
+
+<hr>
+<h2>
+KeyChain
+</h2>
+<ul>
+<li>
+<a href="https://velog.io/@godo/Keychain-iOS">Keychain 사용법!</a>
+</li>
+</ul>
+
+<hr>
+<h2>
+Memory Leak 분석 
+</h2>
+<ul>
+<li>
+<a href="https://velog.io/@godo/Memory-Leak-%EB%B6%84%EC%84%9D-%EB%B0%A9%EB%B2%95">Memory Leak 분석 기초</a>
+</li>
+</ul>
+
 </details>
 
 

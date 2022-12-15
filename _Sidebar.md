@@ -3,8 +3,6 @@
  - [git convention](https://github.com/boostcampwm-2022/iOS08_Acha/wiki/)
  - [프로젝트 구조 및 계획](https://github.com/boostcampwm-2022/iOS08_Acha/wiki/)
 
-### 개발로그
-
 ### 회고 
 - [1주차](https://aluminum-beech-1e1.notion.site/1-7275fad5e0fd475c8281e8124dac5d10)
 - [2주차](https://aluminum-beech-1e1.notion.site/2-6798a15ce0f142088f6d5b1c513da305)
